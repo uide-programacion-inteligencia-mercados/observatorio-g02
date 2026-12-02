@@ -1,7 +1,7 @@
 Cada integrante agrega UNA linea: haz clic al final de una linea vacia y escribe tu nombre y lo que hiciste.
 Anthony Josue Landeta García - Subí y revisé la API del grupo G02 y participé en la prueba de funcionamiento en Colab.
 Diana Brigette Andrade Barahona - Revisé la estructura de la carpeta api y verifiqué que main.py, requirements.txt y APORTES_API.txt estén correctamente cargados.
-- Participé en la ejecución de la API del grupo G02 en Google Colab y revisé los códigos de respuesta obtenidos.
+David Urigüen Ávila - Participé en la ejecución de la API del grupo G02 en Google Colab y revisé los códigos de respuesta obtenidos.
 - Probé el endpoint de variación en /docs y verifiqué que la API devolviera correctamente el código 200.
 - Participé en la revisión de los resultados de la API y en la preparación de evidencias para el informe grupal.
 
