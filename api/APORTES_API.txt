@@ -3,7 +3,7 @@ Anthony Josue Landeta Garcia - Subí y revisé la API del grupo G02 y participé
 Diana Brigette Andrade Barahona - Revisé la estructura de la carpeta api y verifiqué que main.py, requirements.txt y APORTES_API.txt estén correctamente cargados.
 David Urigüen - Participé en la ejecución de la API del grupo G02 en Google Colab y revisé los códigos de respuesta obtenidos.
 - Probé el endpoint de variación en /docs y verifiqué que la API devolviera correctamente el código 200.
-- Participé en la revisión de los resultados de la API y en la preparación de evidencias para el informe grupal.
+Saúl Robalino - Participé en la revisión de los resultados de la API y en la preparación de evidencias para el informe grupal.
 
 
 
