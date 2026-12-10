@@ -8,3 +8,4 @@
 {"momento": "2026-11-24T00:49:58Z", "fecha": "2026-11-24", "equipo": "g02", "canal": "slack", "estado": "enviado", "modo": "real", "intentos": 1, "detalle": "ok"}
 {"momento": "2026-12-01T03:51:18Z", "fecha": "2026-12-01", "equipo": "g02", "canal": "slack", "estado": "enviado", "modo": "real", "intentos": 1, "detalle": "ok"}
 {"momento": "2026-12-08T02:58:19Z", "fecha": "2026-12-08", "equipo": "g02", "canal": "slack", "estado": "enviado", "modo": "real", "intentos": 1, "detalle": "ok"}
+{"momento": "2026-12-10T21:59:00Z", "fecha": "2026-12-10", "equipo": "g02", "canal": "ensayo", "estado": "ensayo", "modo": "ensayo", "intentos": 0, "detalle": "canales listos: slack"}
