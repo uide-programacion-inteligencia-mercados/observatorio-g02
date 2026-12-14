@@ -57,3 +57,4 @@ fecha_utc,corrida,estado,motivo,filas,segundos
 2026-12-11T03:08:42+00:00,48703535057,verde,todo bien,22,2.5
 2026-12-12T03:08:01+00:00,48923152521,amarillo,"funcionó, pero tuvo que reintentar",22,54.3
 2026-12-13T01:54:33+00:00,49053517240,verde,todo bien,22,2.5
+2026-12-14T01:40:02+00:00,49193145737,verde,todo bien,22,4.0
