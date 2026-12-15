@@ -1,41 +1,40 @@
 # Agente · Observatorio G02 · El crédito del país
 
-**Qué es:** un programa que vigila los datos y sigue un ciclo de 4 pasos:
+**Qué es:** un programa que **vigila nuestros datos de crédito y morosidad** y sigue un ciclo de 4 pasos:
 
-1. **Observa:** mira los datos.
-2. **Decide:** con una regla, ve si algo cambió más de lo normal.
-3. **Actúa:** la IA redacta el aviso para el gerente.
-4. **Registra:** anota lo que pasó.
+1. **Observa:** lee los datos que guarda el robot en `data/indicadores_g02.csv` (Banco Mundial, Ecuador, 2015 a 2025).
+2. **Decide:** con una regla, ve si el crédito o la morosidad cambiaron más de lo normal de un año a otro.
+3. **Actúa:** la IA redacta un aviso de una frase para el comité de riesgos.
+4. **Registra:** anota lo que pasó en una bitácora (`bitacora_agente_g02.jsonl`).
 
 **Con qué está hecho:** Python en Google Colab y **Qwen** (`qwen2.5:1.5b`), un modelo de IA abierto y gratis que corre con **Ollama**, sin clave y sin pagar por consulta.
 
-**Regla de oro:** el programa calcula, la IA explica y redacta, y la persona revisa y decide.
+**Regla de oro:** el programa calcula, la IA explica y redacta, y una persona revisa y decide.
 
-## De dónde sale
+## Los archivos
 
-Es el taller **P3-TA-A3 · Un modelo y un agente para el observatorio** de la semana 14 (3 de diciembre de 2026). Cada integrante lo hizo de forma individual, con su sector:
-
-| Integrante | Sector |
+| Archivo | Qué es |
 |---|---|
-| Diana Andrade | Tumbaco |
-| Anthony Landeta | Cumbayá |
-| Paula Paredes | Conocoto |
-| Saúl Robalino | Cumbayá |
-| David Urigüen | Carcelén |
+| **`AGENTE_G02_Credito.ipynb`** | **El agente del proyecto.** Trabaja con nuestros datos de crédito y morosidad. Es el que se muestra. |
+| `TALLER_TA_A3_LLM_Agentes.ipynb` | El taller del profe de la semana 14, tal como lo entregó. Ahí practicamos con datos de la clase (precio por m² de sectores de Quito). El cuaderno del agente usa su mismo bloque 1 y su misma forma de trabajar. |
 
-El cuaderno **`TALLER_TA_A3_LLM_Agentes.ipynb`** es el que dio el profe y no tiene cambios. Usa los datos de práctica de la clase (precio por m² por sector de Quito), no los del observatorio.
-
-## Cómo correrlo
+## Cómo correr el agente del proyecto
 
 Ábrelo directo en Colab:
-https://colab.research.google.com/github/uide-programacion-inteligencia-mercados/observatorio-g02/blob/main/agente/TALLER_TA_A3_LLM_Agentes.ipynb
+https://colab.research.google.com/github/uide-programacion-inteligencia-mercados/observatorio-g02/blob/main/agente/AGENTE_G02_Credito.ipynb
 
 Pulsa ▶ en cada bloque, en orden, y espera la marca verde:
 
 1. **Bloque 1 · Encender el modelo** (1 a 5 minutos). Debe decir `MODO: ollama | MODELO: qwen2.5:1.5b`. Si dice `simulado`, pulsa ▶ otra vez.
-2. **Bloque 2 · Cómo era y cómo es:** elige tu sector.
-3. **Bloque 3 · Quién creció más** y **Bloque 4 · Tu estimación** (opcionales).
-4. **Bloque 5 · El agente:** con la regla en 5 %, avisa cuando un sector sube o baja 5 % o más en una semana. Con la regla en 8 % no avisa. Así se ve que **la regla decide y la IA solo redacta**.
+2. **Bloque 2 · Cómo era y cómo es:** elige *Morosidad bancaria* o *Crédito al sector privado*. Debe decir `Datos leídos del GitHub del grupo`.
+3. **Bloque 3 · Crédito frente a morosidad:** responde la pregunta del comité.
+4. **Bloque 4 · Escenario, riesgo y recomendación** (opcional): proyecta un año y la IA llena un informe que revisa Pydantic.
+5. **Bloque 5 · El agente:**
+   - año **2025** y regla **5**: avisa por la morosidad, que bajó de 4,82 % a 4,45 % (-7,6 %);
+   - regla **8**: no avisa, así se ve que **la regla decide y la IA solo redacta**;
+   - año **2023**: avisa por el salto de la morosidad, de 3,16 % a 4,72 % (+49,6 %).
+
+Si el GitHub no responde, el cuaderno usa una copia de los datos guardada adentro y lo dice.
 
 ## Cómo encaja con el observatorio
 
@@ -43,14 +42,11 @@ Pulsa ▶ en cada bloque, en orden, y espera la marca verde:
 Datos → Pipeline → Agente → Reportes
 ```
 
-- Nuestro robot (`robot_banco_mundial.py`) ya sigue el mismo ciclo, pero con reglas y sin IA:
-  - **observa:** trae el crédito y la morosidad del Banco Mundial;
-  - **decide:** revisa las reglas de calidad;
-  - **actúa:** guarda los datos, escribe el informe o abre una alerta;
-  - **registra:** anota en `logs/bitacora_g02.jsonl` y `logs/salud_g02.csv`.
-- **Siguiente paso:** aplicar la regla del agente al crédito y la morosidad, y que la IA redacte el aviso para el informe que llega a Slack. Una persona lo revisa antes de enviarlo.
+- El **pipeline** (`robot_banco_mundial.py`) trae y guarda `data/indicadores_g02.csv` todos los días.
+- El **agente** lee ese archivo, decide con su regla y la IA redacta el aviso.
+- Una persona revisa el aviso y puede pasarlo al **informe** que llega al comité por Slack.
 
 ## Lo que aprendimos
 
-- La IA a veces inventa. En una prueba dijo que un sector bajó por "fluctuaciones del mercado", algo que nunca le dimos.
-- Por eso las cifras las calcula el programa, cada respuesta trae una línea **COMPRUÉBALO** y la decisión es de una persona.
+- En el taller, la IA dijo que un sector bajó por "fluctuaciones del mercado", algo que nunca le dimos.
+- Por eso las cifras las calcula el programa, el pedido le prohíbe inventar cifras y causas, cada bloque trae una línea **COMPRUÉBALO** y la decisión es de una persona.
