@@ -16,7 +16,7 @@
 | Archivo | Qué es |
 |---|---|
 | **`AGENTE_G02_Credito.ipynb`** | **El agente del proyecto.** Trabaja con nuestros datos de crédito y morosidad. Es el que se muestra. |
-| `TALLER_TA_A3_LLM_Agentes.ipynb` | El taller del profe de la semana 14, tal como lo entregó. Ahí practicamos con datos de la clase (precio por m² de sectores de Quito). El cuaderno del agente usa su mismo bloque 1 y su misma forma de trabajar. |
+| `bitacora_agente_g02.jsonl` | La bitácora de una corrida real del agente en Colab (15 de diciembre). Cada línea es una vez que corrió el bloque 5: fecha, año, regla, qué indicador avisó y el aviso que escribió la IA. |
 
 ## Cómo correr el agente del proyecto
 
@@ -35,6 +35,12 @@ Pulsa ▶ en cada bloque, en orden, y espera la marca verde:
    - año **2023**: avisa por el salto de la morosidad, de 3,16 % a 4,72 % (+49,6 %).
 
 Si el GitHub no responde, el cuaderno usa una copia de los datos guardada adentro y lo dice.
+
+## Dónde se ve la bitácora
+
+Cada vez que corres el bloque 5, el agente agrega una línea a `bitacora_agente_g02.jsonl`. Ese archivo se crea **en Colab**: pulsa el ícono de la **carpeta** en la barra de la izquierda y ábrelo con doble clic (para bajarlo: los tres puntos, **Descargar**).
+
+No se sube solo a GitHub porque Colab es otra computadora: para escribir aquí necesitaría una clave con permiso, y esa clave no se pone en un cuaderno público. Además, si Colab se desconecta, el archivo se borra. Por eso dejamos en esta carpeta la bitácora de una corrida real.
 
 ## Cómo encaja con el observatorio
 
