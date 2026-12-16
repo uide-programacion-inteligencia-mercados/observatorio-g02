@@ -61,3 +61,4 @@ fecha_utc,corrida,estado,motivo,filas,segundos
 2026-12-15T07:29:37+00:00,49488068243,rojo,"la fuente falló: FS.AST.PRVT.GD.ZS: no contestó después de 4 intentos (HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30))",0,134.4
 2026-12-15T21:17:20+00:00,49649400488,amarillo,"funcionó, pero tuvo que reintentar",22,36.4
 2026-12-15T22:54:49+00:00,49668128747,rojo,la fuente falló: FS.AST.PRVT.GD.ZS: no contestó después de 4 intentos (SIMULACRO: el Banco Mundial no contesta (falla provocada a propósito)),0,14.0
+2026-12-16T04:41:50+00:00,49720221210,verde,todo bien,22,4.0
