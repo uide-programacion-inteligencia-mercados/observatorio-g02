@@ -4,12 +4,12 @@
 **Integrantes:** ver [EQUIPO.md](EQUIPO.md)
 
 ## La pregunta que responde nuestro observatorio
-___  (el líder la completa: debe tener quién, qué se mide y contra qué se compara)
+¿Cómo se relacionan los niveles de recaudación del SRI por provincia en Ecuador con la evolución del crédito y la morosidad durante el período analizado?
 
 ## De dónde viene cada dato
-Se completa en la tarea «Dos fuentes entrando».
+Todos los datos obtenidos fueron a través de la Página del SRI
 
 ## Declaración de uso de IA
-___  (qué herramienta, para qué y qué verificamos nosotros)
+Se utilizó ChatGPT como herramienta de apoyo para comprender las instrucciones.
 
 ---
