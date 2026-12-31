@@ -401,3 +401,8 @@
 {"momento_utc": "2026-12-30T22:20:39+00:00", "corrida": "52802982779", "equipo": "g02", "nivel": "INFO", "evento": "FB.AST.NPER.ZS: recibido"}
 {"momento_utc": "2026-12-30T22:20:39+00:00", "corrida": "52802982779", "equipo": "g02", "nivel": "INFO", "evento": "datos aprobados y guardados", "filas": 22, "archivo": "data/indicadores_g02.csv"}
 {"momento_utc": "2026-12-30T22:20:41+00:00", "corrida": "52802982779", "equipo": "g02", "nivel": "INFO", "evento": "informe PDF generado", "archivo": "reports/informe_g02.pdf", "paginas": 2, "kb": 55}
+{"momento_utc": "2026-12-31T17:46:03+00:00", "corrida": "53010981569", "equipo": "g02", "nivel": "INFO", "evento": "inicio de la corrida", "simulacro": false}
+{"momento_utc": "2026-12-31T17:46:03+00:00", "corrida": "53010981569", "equipo": "g02", "nivel": "INFO", "evento": "FS.AST.PRVT.GD.ZS: recibido"}
+{"momento_utc": "2026-12-31T17:46:03+00:00", "corrida": "53010981569", "equipo": "g02", "nivel": "INFO", "evento": "FB.AST.NPER.ZS: recibido"}
+{"momento_utc": "2026-12-31T17:46:03+00:00", "corrida": "53010981569", "equipo": "g02", "nivel": "INFO", "evento": "datos aprobados y guardados", "filas": 22, "archivo": "data/indicadores_g02.csv"}
+{"momento_utc": "2026-12-31T17:46:04+00:00", "corrida": "53010981569", "equipo": "g02", "nivel": "INFO", "evento": "informe PDF generado", "archivo": "reports/informe_g02.pdf", "paginas": 2, "kb": 55}
